@@ -1,0 +1,25 @@
+.MuiSelect-select,
+.MuiSelect-outlined,
+.MuiInputBase-input,
+.MuiOutlinedInput-input,
+.css-hp673y-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+  border: none !important; /* Remove border */
+  outline: none !important; /* Remove outline */
+  box-shadow: none !important; /* Remove box shadow */
+}
+/* .MuiSelect-select {
+  padding: 0;
+  outline: 0;
+  border-width: 0;
+  outline-width: 0;
+} */
+
+.MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-sm-8.MuiGrid-grid-md-6.css-rah4ii-MuiGrid-root {
+  @media (min-width: 900px) {
+    width: 100%;
+  }
+}
+
+.MuiGrid-root.MuiGrid-item {
+  flex-basis: 100%;
+}
